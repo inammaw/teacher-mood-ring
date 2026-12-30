@@ -1,0 +1,13 @@
+{
+  "name": "teacher-mood-ring",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A tiny, playful way for college students to share how the teacher's mood was after class.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
